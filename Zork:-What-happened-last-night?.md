@@ -51,9 +51,7 @@ They are not decided yet.
 
 
 ##5.MAP.
-
-
-
+![MAP](https://gyazo.com/325d5dce2ff98cf565e915b23dfcf970)
 
 
 
