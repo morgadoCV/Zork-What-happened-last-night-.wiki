@@ -51,7 +51,7 @@ They are not decided yet.
 
 
 ##5.MAP.
-![MAP](
+![MAP](https://raw.githubusercontent.com/morgadoCV/Zork-What-happened-last-night-/master/Zork's%20map.JPG)
 
 
 
