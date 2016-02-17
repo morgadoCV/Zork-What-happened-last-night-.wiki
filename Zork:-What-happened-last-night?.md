@@ -13,25 +13,25 @@ You are at the sickroom, you must investigate what happened to you, maybe a dark
 
 - **Wand** (It gives you more DMG and you can use NORMAL, INSTAKILL, LUMOS & STUN spells).
 
--**Book that contains the instakill spells.** (When u find it and read it, you can use the new spell, you can find it on the chamber of secrets, the special feature.)
+- **Book that contains the instakill spells.** (When u find it and read it, you can use the new spell, you can find it on the chamber of secrets, the special feature.)
 
--**Book that contains stun spell** (Once you have read it you can use this new spell, it stuns your opponent, may not be 100% effective).
+- **Book that contains stun spell** (Once you have read it you can use this new spell, it stuns your opponent, may not be 100% effective).
 
 -**Layer** (If you don't find it you can't enter to different rooms).
 
--**Heavy layer**(You can't take it).
+- **Heavy layer**(You can't take it).
 
--**Time-Turner** (Once you have it, you unlock the comand "GO ___" where ___--> a rooam where you have been before. A friend give it to you if you don't kill him).
+- **Time-Turner** (Once you have it, you unlock the comand "GO ___" where ___--> a rooam where you have been before. A friend give it to you if you don't kill him).
 
--**Keys** (They don't have any use).
+- **Keys** (They don't have any use).
 
--**Lamp** (Once you take it a message will appear: Dude, you are a wizard, remember it. You unlock the LUMOS spell).
+- **Lamp** (Once you take it a message will appear: Dude, you are a wizard, remember it. You unlock the LUMOS spell).
 
--**Goddric's Griffindor sword** (Only way to kill the basilisk you will find at the chamber of secrets, if you use it vs the dark wizard you will instadie).
+- **Goddric's Griffindor sword** (Only way to kill the basilisk you will find at the chamber of secrets, if you use it vs the dark wizard you will instadie).
 
--**Your parent's photo **(if you kill the basilisk, he will drop that item, you should not take it cause once you have taken it, the dark wizard turns immortal to normal spells, you can only kill him using the INSTAKILL spell).
+- **Your parent's photo **(if you kill the basilisk, he will drop that item, you should not take it cause once you have taken it, the dark wizard turns immortal to normal spells, you can only kill him using the INSTAKILL spell).
 
--**Broom **(if you take it and use it a message appears: "Message from the Oak Professor, every think has its time).
+- **Broom**(if you take it and use it a message appears: "Message from the Oak Professor, every think has its time).
 
 
 
